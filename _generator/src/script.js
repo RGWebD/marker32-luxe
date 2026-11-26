@@ -44,10 +44,7 @@ const chips=$$('.chip');
 chips.forEach(c=>c.addEventListener('click',()=>{const f=c.dataset.f;
  chips.forEach(x=>{const on=x===c;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
  $$('.mn-sec').forEach(s=>{s.classList.toggle('off',f!=='all'&&s.dataset.k!==f);s.classList.add('in')})}));
-/* Resy: open Resy's own booking modal when its script is ready; otherwise the plain resy.com link works */
-document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[data-resy]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
- const R=window.resyWidget;if(!R||!R.openModal||innerWidth<700)return;
- try{const o=R.config?R.config({venueId:5795,apiKey:"uyx2gh3ZGSVNLavpGKkut7pcEuJO9aIS"}):{venueId:5795,apiKey:"uyx2gh3ZGSVNLavpGKkut7pcEuJO9aIS"};e.preventDefault();R.openModal(o)}catch(err){}});
+/* Reserve links open Resy (resy.com) in a new tab: the Resy embed modal returned "Access denied" off marker32.com, so it is not used. */
 /* demo pill */
 const demo=$('.demo');
 if(demo){try{if(sessionStorage.getItem('m32demo'))demo.hidden=true}catch(e){}

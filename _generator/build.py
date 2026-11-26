@@ -155,7 +155,6 @@ index=head("Marker 32 · Waterfront Seafood on the Intracoastal, Jacksonville FL
 </main>
 {footer()}
 <script src="assets/script.js?v={V}" defer></script>
-<script src="https://widgets.resy.com/embed.js" defer></script>
 </body></html>'''
 open(f'{OUT}/index.html','w').write(index)
 
@@ -185,7 +184,6 @@ menu=head("Menu · Marker 32, Waterfront Seafood in Jacksonville",
 </main>
 {footer()}
 <script src="assets/script.js?v={V}" defer></script>
-<script src="https://widgets.resy.com/embed.js" defer></script>
 </body></html>'''
 open(f'{OUT}/menu.html','w').write(menu)
 p404=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found · Marker 32</title><meta name="robots" content="noindex"><link rel="icon" href="/{REPO}/favicon.ico"><link rel="stylesheet" href="/{REPO}/assets/styles.css?v={V}"></head>
